@@ -115,11 +115,15 @@ Y un amigo le dejó esta promesa:
 *"Đan Thy, te prometo que si hay otra vida, te voy a encontrar y voy a volver a ser tu amigo. Te quiero 3000."*
 
 **[7:40 CIERRE]**
-*[Su voz, de fondo: "Quiero vivir…"]*
-Ella quería vivir. Y no le alcanzó el tiempo.
-Así que no dejes que la última palabra la tengan los que le preguntaron si ya se había muerto.
-Escríbele tú. Una despedida, una oración, un 🤍. Y comparte esto, para que la recuerden por su lucha… y no por las mentiras.
-Descansa, Catarina. 🕊️
+Le preguntaron si se lo había buscado.
+Le preguntaron si ya se había curado.
+Le preguntaron si todavía no se moría.
+Y ella respondió todo de la misma forma: viviendo. Maquillada, bailando, sonriendo… hasta el último video.
+*[Su voz, sin música: "Quiero vivir. Tengo tantas ganas de vivir."]*
+Tenía 23 años. Quería vivir. Y peleó una pelea hermosa hasta el final.
+Ella ya no puede leer los comentarios… pero su familia y sus amigos sí.
+Así que no te vayas sin despedirte. Escríbele algo bonito abajo, dale like y comparte este video, para que la gente recuerde su lucha y no las mentiras.
+Descansa en paz, Catarina. 🕊️
 **[MONTAJE FINAL EN CAPCUT: sus transformaciones más famosas, rápidas al ritmo de la música → baja a cámara lenta → termina en su sonrisa del video del confeti → pantalla negra: "Đan Thy 2003–2026 🕊️"]**
 
 ---
@@ -214,9 +218,13 @@ And one friend left her this promise:
 *"Đan Thy, I promise you that if there's another life, I'll find you and be your friend again. I love you 3000."*
 
 **[7:40 CLOSING]**
-*[Her voice, underneath: "I want to live…"]*
-She wanted to live. And she ran out of time.
-So don't let the last word belong to the people who asked her if she was dead yet.
-Write to her yourself. A goodbye, a prayer, a 🤍. And share this, so she's remembered for her fight… not for the lies.
-Rest, Catarina. 🕊️
+They asked her if she brought it on herself.
+They asked her if she was cured yet.
+They asked her if she was dead yet.
+And she answered all of it the same way: by living. Made up, dancing, smiling… until the very last video.
+*[Her voice, no music: "I want to live. I want to live so badly."]*
+She was 23. She wanted to live. And she fought a beautiful fight to the very end.
+She can't read the comments anymore… but her family and friends can.
+So don't leave without saying goodbye. Write her something beautiful below, like and share this video, so people remember her fight and not the lies.
+Rest in peace, Catarina. 🕊️
 **[FINAL CAPCUT MONTAGE: her most famous transformations, fast cuts to the beat → slows to slow-motion → ends on her smile from the confetti video → black screen: "Đan Thy 2003–2026 🕊️"]**
