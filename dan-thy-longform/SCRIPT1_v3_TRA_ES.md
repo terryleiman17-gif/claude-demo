@@ -115,10 +115,11 @@ Y un amigo le dejó esta promesa:
 *"Đan Thy, te prometo que si hay otra vida, te voy a encontrar y voy a volver a ser tu amigo. Te quiero 3000."*
 
 **[7:40 CIERRE]**
-Internet le preguntó si se lo había buscado. Le preguntó si ya se había curado. Le preguntó si todavía no se moría.
-Ella respondió todo con lo mismo: viviendo. Maquillada, bailando y sonriendo hasta el último video.
-Peleó una pelea hermosa. Hasta el final.
-Si la querías, si la vas a extrañar… no te vayas sin despedirte. Dale like, comparte este video para que su verdad llegue más lejos que las mentiras, y deja tu despedida en los comentarios. Una oración, un 🤍, una palabra. Que descanse en paz, Catarina.
+*[Su voz, de fondo: "Quiero vivir…"]*
+Ella quería vivir. Y no le alcanzó el tiempo.
+Así que no dejes que la última palabra la tengan los que le preguntaron si ya se había muerto.
+Escríbele tú. Una despedida, una oración, un 🤍. Y comparte esto, para que la recuerden por su lucha… y no por las mentiras.
+Descansa, Catarina. 🕊️
 **[MONTAJE FINAL EN CAPCUT: sus transformaciones más famosas, rápidas al ritmo de la música → baja a cámara lenta → termina en su sonrisa del video del confeti → pantalla negra: "Đan Thy 2003–2026 🕊️"]**
 
 ---
@@ -213,8 +214,9 @@ And one friend left her this promise:
 *"Đan Thy, I promise you that if there's another life, I'll find you and be your friend again. I love you 3000."*
 
 **[7:40 CLOSING]**
-The internet asked her if she brought it on herself. It asked her if she was cured yet. It asked her if she was dead yet.
-She answered all of it the same way: by living. Made up, dancing and smiling until the very last video.
-She fought a beautiful fight. To the very end.
-If you loved her, if you're going to miss her… don't leave without saying goodbye. Like, share this video so her truth goes further than the lies, and leave your farewell in the comments. A prayer, a 🤍, a word. Rest in peace, Catarina.
+*[Her voice, underneath: "I want to live…"]*
+She wanted to live. And she ran out of time.
+So don't let the last word belong to the people who asked her if she was dead yet.
+Write to her yourself. A goodbye, a prayer, a 🤍. And share this, so she's remembered for her fight… not for the lies.
+Rest, Catarina. 🕊️
 **[FINAL CAPCUT MONTAGE: her most famous transformations, fast cuts to the beat → slows to slow-motion → ends on her smile from the confetti video → black screen: "Đan Thy 2003–2026 🕊️"]**
