@@ -107,6 +107,9 @@ Nunca la copió. **Se inspiró en ella.** Y si lo piensas, ¿qué mejor homenaje
 26 de noviembre. Confeti. Una sonrisa enorme. *"¡Ya estoy en casa!"*
 Diez días después, el 6 de diciembre, poco después de la una de la tarde, Đan Thy murió. 23 años.
 **[CONFIRM: LAST PHOTO]** **[CONFIRM: NOTES]**
+Su mejor amiga publicó en su cuenta lo que Đan Thy quería.
+**[TARJETA TRIPLE: 1) captura original en vietnamita → 2) traducción al español → 3) traducción al inglés, apareciendo una tras otra]**
+**[CONFIRM: texto exacto del post de su mejor amiga]**
 Su familia pidió privacidad. Hubo una misa en su casa el 7 de diciembre, y será cremada el 9 en Ho Chi Minh. Estrellas como Trấn Thành **[CONFIRM: OTHER STARS]** se despidieron de ella.
 Y un amigo le dejó esta promesa:
 *"Đan Thy, te prometo que si hay otra vida, te voy a encontrar y voy a volver a ser tu amigo. Te quiero 3000."*
@@ -114,7 +117,9 @@ Y un amigo le dejó esta promesa:
 **[7:40 CIERRE]**
 Internet le preguntó si se lo había buscado. Le preguntó si ya se había curado. Le preguntó si todavía no se moría.
 Ella respondió todo con lo mismo: viviendo. Maquillada, bailando y sonriendo hasta el último video.
-Si llegaste hasta aquí, deja un 🤍 por Catarina, y escribe abajo cuál era tu transformación favorita. La voy a leer.
+Peleó una pelea hermosa. Hasta el final.
+Si la querías, si la vas a extrañar… no te vayas sin despedirte. Dale like, comparte este video para que su verdad llegue más lejos que las mentiras, y deja tu despedida en los comentarios. Una oración, un 🤍, una palabra. Que descanse en paz, Catarina.
+**[MONTAJE FINAL EN CAPCUT: sus transformaciones más famosas, rápidas al ritmo de la música → baja a cámara lenta → termina en su sonrisa del video del confeti → pantalla negra: "Đan Thy 2003–2026 🕊️"]**
 
 ---
 
@@ -200,6 +205,9 @@ She never copied her. **She was inspired by her.** And if you think about it, wh
 November 26th. Confetti. A huge smile. *"I'm home now!"*
 Ten days later, on December 6th, a little after one in the afternoon, Đan Thy died. 23 years old.
 **[CONFIRM: LAST PHOTO]** **[CONFIRM: NOTES]**
+Her best friend posted on her account what Đan Thy wanted.
+**[TRIPLE CARD: 1) original Vietnamese screenshot → 2) Spanish translation → 3) English translation, appearing one after another]**
+**[CONFIRM: exact text of the best friend's post]**
 Her family asked for privacy. There was a mass at her home on December 7th, and she will be cremated on the 9th in Ho Chi Minh City. Stars like Trấn Thành **[CONFIRM: OTHER STARS]** said goodbye to her.
 And one friend left her this promise:
 *"Đan Thy, I promise you that if there's another life, I'll find you and be your friend again. I love you 3000."*
@@ -207,4 +215,6 @@ And one friend left her this promise:
 **[7:40 CLOSING]**
 The internet asked her if she brought it on herself. It asked her if she was cured yet. It asked her if she was dead yet.
 She answered all of it the same way: by living. Made up, dancing and smiling until the very last video.
-If you made it this far, leave a 🤍 for Catarina, and write below which transformation was your favorite. I'll read it.
+She fought a beautiful fight. To the very end.
+If you loved her, if you're going to miss her… don't leave without saying goodbye. Like, share this video so her truth goes further than the lies, and leave your farewell in the comments. A prayer, a 🤍, a word. Rest in peace, Catarina.
+**[FINAL CAPCUT MONTAGE: her most famous transformations, fast cuts to the beat → slows to slow-motion → ends on her smile from the confetti video → black screen: "Đan Thy 2003–2026 🕊️"]**
