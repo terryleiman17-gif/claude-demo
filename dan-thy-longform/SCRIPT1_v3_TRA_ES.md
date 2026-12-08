@@ -110,7 +110,7 @@ Diez días después, el 6 de diciembre, poco después de la una de la tarde, Đa
 Su mejor amiga publicó en su cuenta lo que Đan Thy quería.
 **[TARJETA TRIPLE: 1) captura original en vietnamita → 2) traducción al español → 3) traducción al inglés, apareciendo una tras otra]**
 **[CONFIRM: texto exacto del post de su mejor amiga]**
-Su familia pidió privacidad. Hubo una misa en su casa el 7 de diciembre, y será cremada el 9 en Ho Chi Minh. Estrellas como Trấn Thành **[CONFIRM: OTHER STARS]** se despidieron de ella.
+Su familia pidió privacidad. Hubo una misa en su casa el 7 de diciembre, y será cremada el 9 en Ho Chi Minh. Estrellas como Trấn Thành se despidieron de ella. Y sus amigos creadores también: Vince Alarcon, con quien grabó en Filipinas, y Raein **[CONFIRM: sus palabras exactas; mostrar capturas de sus TikToks de tributo, triple tarjeta: original → español → inglés]**.
 Y un amigo le dejó esta promesa:
 *"Đan Thy, te prometo que si hay otra vida, te voy a encontrar y voy a volver a ser tu amigo. Te quiero 3000."*
 
@@ -209,7 +209,7 @@ Ten days later, on December 6th, a little after one in the afternoon, Đan Thy d
 Her best friend posted on her account what Đan Thy wanted.
 **[TRIPLE CARD: 1) original Vietnamese screenshot → 2) Spanish translation → 3) English translation, appearing one after another]**
 **[CONFIRM: exact text of the best friend's post]**
-Her family asked for privacy. There was a mass at her home on December 7th, and she will be cremated on the 9th in Ho Chi Minh City. Stars like Trấn Thành **[CONFIRM: OTHER STARS]** said goodbye to her.
+Her family asked for privacy. There was a mass at her home on December 7th, and she will be cremated on the 9th in Ho Chi Minh City. Stars like Trấn Thành said goodbye to her. So did her creator friends: Vince Alarcon, who she filmed with in the Philippines, and Raein **[CONFIRM: their exact words; show screenshots of their tribute TikToks, triple card: original → Spanish → English]**.
 And one friend left her this promise:
 *"Đan Thy, I promise you that if there's another life, I'll find you and be your friend again. I love you 3000."*
 

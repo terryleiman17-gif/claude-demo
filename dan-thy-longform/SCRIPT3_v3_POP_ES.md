@@ -103,7 +103,7 @@ Poco después de la una de la tarde, se fue. 23 años.
 Su mejor amiga publicó en su cuenta lo que ella quería.
 **[TARJETA TRIPLE: original en vietnamita → español → inglés] [CONFIRM]**
 **[CONFIRM: LAST PHOTO]**
-Trấn Thành y otras estrellas **[CONFIRM: OTHER STARS]** la despidieron. Su familia pidió privacidad. Misa en casa el 7. Cremación el 9 de diciembre.
+Trấn Thành la despidió, igual que sus amigos Vince Alarcon y Raein **[CONFIRM: palabras + capturas]**. Su familia pidió privacidad. Misa en casa el 7. Cremación el 9 de diciembre.
 
 **[8:50 CIERRE]**
 Doscientos días. Le contestó a la crueldad con maquillaje, con risa, con ganas de vivir. Y peleó una pelea hermosa, hasta el final.
@@ -201,7 +201,7 @@ A little after one in the afternoon, she was gone. 23 years old.
 Her best friend posted on her account what she wanted.
 **[TRIPLE CARD: original Vietnamese → Spanish → English] [CONFIRM]**
 **[CONFIRM: LAST PHOTO]**
-Trấn Thành and other stars **[CONFIRM: OTHER STARS]** said goodbye. Her family asked for privacy. Mass at home on the 7th. Cremation on December 9th.
+Trấn Thành said goodbye, and so did her friends Vince Alarcon and Raein **[CONFIRM: words + screenshots]**. Her family asked for privacy. Mass at home on the 7th. Cremation on December 9th.
 
 **[8:50 CLOSING]**
 Two hundred days. She answered cruelty with makeup, with laughter, with the will to live. And she fought a beautiful fight, to the very end.
